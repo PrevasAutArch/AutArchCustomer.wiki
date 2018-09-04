@@ -4,6 +4,6 @@ When a aggreagation level is selected a dialog is shown where the user can confi
 The name of the aggregation is by default the source tag + configured suffix for the aggregation level. 
 Description, unit and range is copied from source tag. 
 Available aggregation levels and default name suffix can be configured in [[Aggregate options]]. 
-[[IMAGE OF DIALOG]]
+<img src="https://github.com/PrevasAutArch/AutArchCustomer/blob/master/WikiFiles/NewAggregationDialog.png"/>
 <br/><br/>
 The "Start aggregation from option" is used when historical values are desired. The new aggregation will be recalculated from the selected starttime until the time of creation.
