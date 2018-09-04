@@ -1,5 +1,5 @@
 The aggregate options configuration can be opened from the Admin tool. 
-[[IMAGE]]
+<img src="https://github.com/PrevasAutArch/AutArchCustomer/blob/master/WikiFiles/AggregateOptionsButton.png"/>
 <br/><br/>
 The configuration can be used to set the default prefix 
-[[IMAGE]]
+<img src="https://github.com/PrevasAutArch/AutArchCustomer/blob/master/WikiFiles/AggregateOptionsDialog.png"/>
