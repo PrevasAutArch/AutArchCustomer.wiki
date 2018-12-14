@@ -4,7 +4,7 @@ Python examples:
 - Import multiple classes from same library - from xml.etree import ElementTree, ElementPath
   
   
-.Net example:
+.Net examples:
 - Import entire namespace - from AutArch.DataProviderCore import *
 - Import single class - from Infrastructure.Model import AADateTime
 - Import multiple classes from same namespace - from Infrastructure.Model import AADateTime, TimedItem
